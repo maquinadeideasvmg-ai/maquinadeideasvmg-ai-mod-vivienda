@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "MOD Vivienda",
+  "short_name": "MOD Vivienda",
+  "description": "Reservas, compras y limpieza de tus viviendas",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#e5eaf4",
+  "background_color": "#e5eaf4",
+  "icons": [
+    {"src": "./icons/mod-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/mod-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
