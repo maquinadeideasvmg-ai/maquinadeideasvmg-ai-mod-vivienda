@@ -1,1 +1,1 @@
-# maquinadeideasvmg-ai-mod-vivienda
+# maquinadeideasvmg-mod-vivienda
